@@ -1,5 +1,10 @@
 # Sapienize
 
+> [!WARNING]
+> **Claude skill no longer supported**
+>
+> The developer has suspended support for the Sapienize Claude skill. The skill will no longer receive updates or maintenance. This change applies only to the skill. The browser app and CLI are unaffected.
+
 Sapienize combines AI-text detection with sample-guided drafting and rewriting. Check a text with GPTZero for vendor-reported human, AI-only and mixed probabilities, or generate and rewrite prose using your own or another author's representative writing samples. Writing preserves supplied facts, meaning, uncertainty and scope while matching measured habits. Samples guide voice, not identity, biography or copied passages. Local stylistic analysis remains available offline.
 
 Stylistic analysis, detector observations, and provenance checks support review and product evaluation. By default, writing doesn't use detector results. If you turn on detector-aware refinement, Sapienize can compare one vendor/version's observations between candidates, but only after the fact and voice checks pass. Provenance and watermark results never guide rewriting or ranking. Robust measurement across changing detectors is a research direction, not a current accuracy claim. Any future claim must be supported by a representative, licensed benchmark with leakage-safe held-out evaluation.
